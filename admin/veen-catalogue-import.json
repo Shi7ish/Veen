@@ -1,0 +1,633 @@
+[
+  {
+    "name": "Adult Unisex T-Shirt",
+    "description": "Plain unisex adult cotton T-shirt. Available in multiple colors. Sizes XS to 5XL.",
+    "price": 499,
+    "image": [
+      "/veen-catalogue/adult-tee.jpg"
+    ],
+    "category": "Apparel",
+    "subCategory": "Veen Festive Collection 2026",
+    "sizes": [
+      "XS",
+      "S",
+      "M",
+      "L",
+      "XL",
+      "2XL",
+      "3XL",
+      "4XL",
+      "5XL"
+    ],
+    "bestseller": false,
+    "available": true,
+    "variants": [
+      {
+        "size": "XS",
+        "price": 499,
+        "available": true
+      },
+      {
+        "size": "S",
+        "price": 499,
+        "available": true
+      },
+      {
+        "size": "M",
+        "price": 499,
+        "available": true
+      },
+      {
+        "size": "L",
+        "price": 499,
+        "available": true
+      },
+      {
+        "size": "XL",
+        "price": 499,
+        "available": true
+      },
+      {
+        "size": "2XL",
+        "price": 499,
+        "available": true
+      },
+      {
+        "size": "3XL",
+        "price": 499,
+        "available": true
+      },
+      {
+        "size": "4XL",
+        "price": 499,
+        "available": true
+      },
+      {
+        "size": "5XL",
+        "price": 499,
+        "available": true
+      }
+    ],
+    "customizable": true,
+    "customPrice": 749,
+    "sizeChart": "adult",
+    "garment": "tee",
+    "colors": [],
+    "setType": ""
+  },
+  {
+    "name": "Kids T-Shirt",
+    "description": "Plain kids T-shirt with calligraphy options. Ages 2 to 13 years.",
+    "price": 399,
+    "image": [
+      "/veen-catalogue/kids-tee.jpg"
+    ],
+    "category": "Apparel",
+    "subCategory": "Veen Festive Collection 2026",
+    "sizes": [
+      "2 yrs",
+      "3 yrs",
+      "5 yrs",
+      "7 yrs",
+      "9 yrs",
+      "11 yrs",
+      "13 yrs"
+    ],
+    "bestseller": false,
+    "available": true,
+    "variants": [
+      {
+        "size": "2 yrs",
+        "price": 399,
+        "available": true
+      },
+      {
+        "size": "3 yrs",
+        "price": 399,
+        "available": true
+      },
+      {
+        "size": "5 yrs",
+        "price": 399,
+        "available": true
+      },
+      {
+        "size": "7 yrs",
+        "price": 399,
+        "available": true
+      },
+      {
+        "size": "9 yrs",
+        "price": 399,
+        "available": true
+      },
+      {
+        "size": "11 yrs",
+        "price": 399,
+        "available": true
+      },
+      {
+        "size": "13 yrs",
+        "price": 399,
+        "available": true
+      }
+    ],
+    "customizable": true,
+    "customPrice": 649,
+    "sizeChart": "kids",
+    "garment": "tee",
+    "colors": [],
+    "setType": ""
+  },
+  {
+    "name": "Adult Unisex Ring T-Shirt",
+    "description": "Ring T-shirt in black, white, maroon, or ochre. Sizes XS to 2XL.",
+    "price": 449,
+    "image": [
+      "/veen-catalogue/ring-tee.jpg"
+    ],
+    "category": "Apparel",
+    "subCategory": "Veen Festive Collection 2026",
+    "sizes": [
+      "XS",
+      "S",
+      "M",
+      "L",
+      "XL",
+      "2XL"
+    ],
+    "bestseller": false,
+    "available": true,
+    "variants": [
+      {
+        "size": "XS",
+        "price": 449,
+        "available": true
+      },
+      {
+        "size": "S",
+        "price": 449,
+        "available": true
+      },
+      {
+        "size": "M",
+        "price": 449,
+        "available": true
+      },
+      {
+        "size": "L",
+        "price": 449,
+        "available": true
+      },
+      {
+        "size": "XL",
+        "price": 449,
+        "available": true
+      },
+      {
+        "size": "2XL",
+        "price": 449,
+        "available": true
+      }
+    ],
+    "customizable": true,
+    "customPrice": 699,
+    "sizeChart": "adult",
+    "garment": "tee",
+    "colors": [
+      "Black",
+      "White",
+      "Maroon",
+      "Ochre"
+    ],
+    "setType": ""
+  },
+  {
+    "name": "Women's Baby Tee",
+    "description": "Women's baby tee in black, navy blue, lavender, or baby pink. Sizes XS to 2XL.",
+    "price": 449,
+    "image": [
+      "/veen-catalogue/baby-tee.jpg"
+    ],
+    "category": "Apparel",
+    "subCategory": "Veen Festive Collection 2026",
+    "sizes": [
+      "XS",
+      "S",
+      "M",
+      "L",
+      "XL",
+      "2XL"
+    ],
+    "bestseller": false,
+    "available": true,
+    "variants": [
+      {
+        "size": "XS",
+        "price": 449,
+        "available": true
+      },
+      {
+        "size": "S",
+        "price": 449,
+        "available": true
+      },
+      {
+        "size": "M",
+        "price": 449,
+        "available": true
+      },
+      {
+        "size": "L",
+        "price": 449,
+        "available": true
+      },
+      {
+        "size": "XL",
+        "price": 449,
+        "available": true
+      },
+      {
+        "size": "2XL",
+        "price": 449,
+        "available": true
+      }
+    ],
+    "customizable": true,
+    "customPrice": 699,
+    "sizeChart": "adult",
+    "garment": "tee",
+    "colors": [
+      "Black",
+      "Navy Blue",
+      "Lavender",
+      "Baby Pink"
+    ],
+    "setType": ""
+  },
+  {
+    "name": "Adult Unisex Sweatshirt",
+    "description": "Unisex sweatshirt in baby pink, light blue, navy blue, black, maroon, olive green, lavender, grey, or mint. Sizes XS to 3XL.",
+    "price": 799,
+    "image": [
+      "/veen-catalogue/sweatshirt.jpg",
+      "/veen-catalogue/hoodie-details.jpg"
+    ],
+    "category": "Apparel",
+    "subCategory": "Veen Festive Collection 2026",
+    "sizes": [
+      "XS",
+      "S",
+      "M",
+      "L",
+      "XL",
+      "2XL",
+      "3XL"
+    ],
+    "bestseller": false,
+    "available": true,
+    "variants": [
+      {
+        "size": "XS",
+        "price": 799,
+        "available": true
+      },
+      {
+        "size": "S",
+        "price": 799,
+        "available": true
+      },
+      {
+        "size": "M",
+        "price": 799,
+        "available": true
+      },
+      {
+        "size": "L",
+        "price": 799,
+        "available": true
+      },
+      {
+        "size": "XL",
+        "price": 799,
+        "available": true
+      },
+      {
+        "size": "2XL",
+        "price": 799,
+        "available": true
+      },
+      {
+        "size": "3XL",
+        "price": 799,
+        "available": true
+      }
+    ],
+    "customizable": true,
+    "customPrice": 1099,
+    "sizeChart": "adult",
+    "garment": "sweatshirt",
+    "colors": [
+      "Baby Pink",
+      "Light Blue",
+      "Navy Blue",
+      "Black",
+      "Maroon",
+      "Olive Green",
+      "Lavender",
+      "Grey",
+      "Mint"
+    ],
+    "setType": ""
+  },
+  {
+    "name": "Kids Hoodie",
+    "description": "Kids hoodie in the Veen color range. Ages 2 to 13 years.",
+    "price": 699,
+    "image": [
+      "/veen-catalogue/kids-hoodie.jpg"
+    ],
+    "category": "Apparel",
+    "subCategory": "Veen Festive Collection 2026",
+    "sizes": [
+      "2 yrs",
+      "3 yrs",
+      "5 yrs",
+      "7 yrs",
+      "9 yrs",
+      "11 yrs",
+      "13 yrs"
+    ],
+    "bestseller": false,
+    "available": true,
+    "variants": [
+      {
+        "size": "2 yrs",
+        "price": 699,
+        "available": true
+      },
+      {
+        "size": "3 yrs",
+        "price": 699,
+        "available": true
+      },
+      {
+        "size": "5 yrs",
+        "price": 699,
+        "available": true
+      },
+      {
+        "size": "7 yrs",
+        "price": 699,
+        "available": true
+      },
+      {
+        "size": "9 yrs",
+        "price": 699,
+        "available": true
+      },
+      {
+        "size": "11 yrs",
+        "price": 699,
+        "available": true
+      },
+      {
+        "size": "13 yrs",
+        "price": 699,
+        "available": true
+      }
+    ],
+    "customizable": true,
+    "customPrice": 999,
+    "sizeChart": "kids",
+    "garment": "hoodie",
+    "colors": [
+      "Black",
+      "Blue",
+      "Bottle Green",
+      "Navy Blue",
+      "Red",
+      "Maroon",
+      "Green",
+      "Mustard Yellow",
+      "Baby Pink",
+      "Lavender",
+      "Coral"
+    ],
+    "setType": ""
+  },
+  {
+    "name": "Adult Unisex Hoodie",
+    "description": "Adult unisex hoodie in the Veen color range. Sizes XS to 3XL.",
+    "price": 799,
+    "image": [
+      "/veen-catalogue/adult-hoodie.jpg"
+    ],
+    "category": "Apparel",
+    "subCategory": "Veen Festive Collection 2026",
+    "sizes": [
+      "XS",
+      "S",
+      "M",
+      "L",
+      "XL",
+      "2XL",
+      "3XL"
+    ],
+    "bestseller": false,
+    "available": true,
+    "variants": [
+      {
+        "size": "XS",
+        "price": 799,
+        "available": true
+      },
+      {
+        "size": "S",
+        "price": 799,
+        "available": true
+      },
+      {
+        "size": "M",
+        "price": 799,
+        "available": true
+      },
+      {
+        "size": "L",
+        "price": 799,
+        "available": true
+      },
+      {
+        "size": "XL",
+        "price": 799,
+        "available": true
+      },
+      {
+        "size": "2XL",
+        "price": 799,
+        "available": true
+      },
+      {
+        "size": "3XL",
+        "price": 799,
+        "available": true
+      }
+    ],
+    "customizable": true,
+    "customPrice": 1099,
+    "sizeChart": "adult",
+    "garment": "hoodie",
+    "colors": [
+      "Black",
+      "Blue",
+      "Bottle Green",
+      "Navy Blue",
+      "Red",
+      "Maroon",
+      "Green",
+      "Mustard Yellow",
+      "Baby Pink",
+      "Lavender",
+      "Coral"
+    ],
+    "setType": ""
+  },
+  {
+    "name": "Parent + Child T-Shirt Set",
+    "description": "Matching set: one adult and one child T-shirt.",
+    "price": 1299,
+    "image": [
+      "/veen-catalogue/adult-tee.jpg",
+      "/veen-catalogue/kids-tee.jpg"
+    ],
+    "category": "Apparel",
+    "subCategory": "Veen Festive Collection 2026",
+    "sizes": [
+      "1 Adult + 1 Kid"
+    ],
+    "bestseller": false,
+    "available": true,
+    "variants": [
+      {
+        "size": "1 Adult + 1 Kid",
+        "price": 1299,
+        "available": true
+      }
+    ],
+    "customizable": true,
+    "colors": [],
+    "sizeChart": "adult",
+    "setType": "parent-child",
+    "garment": "tee",
+    "customPrice": 1299
+  },
+  {
+    "name": "Family T-Shirt Set of Four",
+    "description": "Matching set: two adult and two kids' T-shirts.",
+    "price": 2599,
+    "image": [
+      "/veen-catalogue/adult-tee.jpg",
+      "/veen-catalogue/kids-tee.jpg"
+    ],
+    "category": "Apparel",
+    "subCategory": "Veen Festive Collection 2026",
+    "sizes": [
+      "2 Adults + 2 Kids"
+    ],
+    "bestseller": false,
+    "available": true,
+    "variants": [
+      {
+        "size": "2 Adults + 2 Kids",
+        "price": 2599,
+        "available": true
+      }
+    ],
+    "customizable": true,
+    "colors": [],
+    "sizeChart": "adult",
+    "setType": "family-four",
+    "garment": "tee",
+    "customPrice": 2599
+  },
+  {
+    "name": "Parent + Child Hoodie Set",
+    "description": "Matching set: one adult and one child hoodie.",
+    "price": 2199,
+    "image": [
+      "/veen-catalogue/adult-hoodie.jpg"
+    ],
+    "category": "Apparel",
+    "subCategory": "Veen Festive Collection 2026",
+    "sizes": [
+      "1 Adult + 1 Kid"
+    ],
+    "bestseller": false,
+    "available": true,
+    "variants": [
+      {
+        "size": "1 Adult + 1 Kid",
+        "price": 2199,
+        "available": true
+      }
+    ],
+    "customizable": true,
+    "colors": [
+      "Black",
+      "Blue",
+      "Bottle Green",
+      "Navy Blue",
+      "Red",
+      "Maroon",
+      "Green",
+      "Mustard Yellow",
+      "Baby Pink",
+      "Lavender",
+      "Coral"
+    ],
+    "sizeChart": "",
+    "setType": "parent-child",
+    "garment": "hoodie",
+    "customPrice": 2199
+  },
+  {
+    "name": "Family Hoodie Set of Four",
+    "description": "Matching set: two adult and two kids' hoodies.",
+    "price": 4449,
+    "image": [
+      "/veen-catalogue/adult-hoodie.jpg"
+    ],
+    "category": "Apparel",
+    "subCategory": "Veen Festive Collection 2026",
+    "sizes": [
+      "2 Adults + 2 Kids"
+    ],
+    "bestseller": false,
+    "available": true,
+    "variants": [
+      {
+        "size": "2 Adults + 2 Kids",
+        "price": 4449,
+        "available": true
+      }
+    ],
+    "customizable": true,
+    "colors": [
+      "Black",
+      "Blue",
+      "Bottle Green",
+      "Navy Blue",
+      "Red",
+      "Maroon",
+      "Green",
+      "Mustard Yellow",
+      "Baby Pink",
+      "Lavender",
+      "Coral"
+    ],
+    "sizeChart": "",
+    "setType": "family-four",
+    "garment": "hoodie",
+    "customPrice": 4449
+  }
+]

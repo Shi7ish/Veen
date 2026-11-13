@@ -1,0 +1,11 @@
+{
+  "name": "forever-store",
+  "version": "1.0.0",
+  "private": true,
+  "scripts": {
+    "server": "npm start --prefix server",
+    "client": "npm run dev --prefix client",
+    "admin": "npm run dev --prefix admin"
+  }
+}
+
