@@ -24,6 +24,8 @@ const orderSchema = new mongoose.Schema({
     balancePaid : {type : Boolean, default : false},
     advancePaidAt : {type : Number},
     balancePaidAt : {type : Number},
+    manufacturingStatus : {type : String, enum : ['pending', 'sending', 'sent', 'failed'], default : 'pending'},
+    manufacturingSentAt : {type : Number},
 
 })
 

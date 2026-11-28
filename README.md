@@ -51,9 +51,24 @@ CLOUDINARY_SECRET_KEY=<api-secret>
 RAZORPAY_KEY_ID=
 RAZORPAY_SECRET_KEY=
 STRIPE_SECRET_KEY=
+
+# Manufacturing order emails
+MANUFACTURING_EMAIL=<manufacturer-email>
+SMTP_HOST=<smtp-host>
+SMTP_PORT=587
+SMTP_SECURE=false
+SMTP_USER=<smtp-username>
+SMTP_PASS=<smtp-password>
+SMTP_FROM=<sender-email>
 ```
 
 The server connects to the `e-commerce` database under `MONGODB_URI`.
+Manufacturing emails are sent after payment is confirmed (or immediately for
+Cash on Delivery). Customized orders are held until the customer approves the
+design; group orders are sent after the advance is paid and the design is
+approved. Failed email attempts are logged and marked on the order.
+The admin Orders page shows delivery status and provides a retry action for
+failed manufacturing emails.
 
 Create `client/.env` and `admin/.env`:
 

@@ -1,5 +1,6 @@
 import orderModel from "../models/OrderModel.js";
 import razorpay from "../config/razorpay.js";
+import { forwardManufacturingOrder } from "../utils/manufacturingEmail.js";
 
 const fail = (message) => {
     const error = new Error(message)
@@ -78,7 +79,12 @@ const verifyGroupPayment = async (req, res) => {
                 { $set: { balancePaid: true, balancePaidAt: Date.now(), payment: true } }
             )
         }
-        return res.json({ success: true, message: stage === "advance" ? "Advance received. Your order is confirmed." : "Balance received. Thank you!" })
+        const manufacturingNotification = await forwardManufacturingOrder(order._id)
+        return res.json({
+            success: true,
+            message: stage === "advance" ? "Advance received. Your order is confirmed." : "Balance received. Thank you!",
+            manufacturingNotification
+        })
     } catch (error) {
         return respondError(res, "verifyGroupPayment", error)
     }

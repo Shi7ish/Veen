@@ -1,5 +1,5 @@
 import express from 'express'
-import {placeOrder, placeRazorpayOrder, placeStripeOrder, allOrders, userOrders,updateStatus, verifyStripe, verifyRazorpay} from '../controller/orderController.js'
+import {placeOrder, placeRazorpayOrder, placeStripeOrder, allOrders, userOrders,updateStatus, verifyStripe, verifyRazorpay, retryManufacturingEmail} from '../controller/orderController.js'
 import authAdmin from './../middleware/authUser.js';
 import authUser from '../middleware/auth.js';
 import customerUpload from '../middleware/customerUpload.js';
@@ -11,6 +11,7 @@ const orderRouter = express.Router()
 // Admin Features
 orderRouter.post('/list',authAdmin,allOrders)   
 orderRouter.post('/status',authAdmin,updateStatus)   
+orderRouter.post('/manufacturing/retry',authAdmin,retryManufacturingEmail)
 orderRouter.post('/design/preview',authAdmin,customerUpload,sendPreview)
 
 // Payment Features

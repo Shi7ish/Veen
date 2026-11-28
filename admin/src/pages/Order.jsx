@@ -67,6 +67,25 @@ const Order = ({ token }) => {
     }
   };
 
+  const retryManufacturingEmail = async (orderId) => {
+    try {
+      const response = await axios.post(
+        BackendURL + '/api/order/manufacturing/retry',
+        { orderId },
+        { headers: { token } }
+      );
+      if (response.data.success) {
+        toast.success(response.data.message);
+      } else {
+        toast.error(response.data.message);
+      }
+      await fetchAllOrders();
+    } catch (error) {
+      console.error("retryManufacturingEmail error:", error);
+      toast.error(error.message);
+    }
+  };
+
   const activeFilter = FILTERS.find((f) => f.key === filter) || FILTERS[0];
   const visibleOrders = orders.filter(activeFilter.match);
 
@@ -201,6 +220,25 @@ const Order = ({ token }) => {
                         {order.payment ? 'Paid' : 'Pending'}
                       </span>
                     </p>
+                  )}
+                  <p className='mt-2'>
+                    Manufacturing email:{' '}
+                    <span className={`font-semibold ${
+                      order.manufacturingStatus === 'sent' ? 'text-emerald-600' :
+                      order.manufacturingStatus === 'failed' ? 'text-red-600' :
+                      order.manufacturingStatus === 'sending' ? 'text-blue-600' : 'text-amber-600'
+                    }`}>
+                      {order.manufacturingStatus || 'pending'}
+                    </span>
+                  </p>
+                  {order.manufacturingStatus === 'failed' && (
+                    <button
+                      type='button'
+                      onClick={() => retryManufacturingEmail(order._id)}
+                      className='mt-1 text-xs text-blue-700 underline cursor-pointer'
+                    >
+                      Retry email
+                    </button>
                   )}
                   <p className='text-xs text-gray-400 mt-2'>
                     {new Date(order.date).toLocaleDateString()} at{' '}

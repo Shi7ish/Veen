@@ -28,7 +28,11 @@ const Verify = () => {
                 setStatusMessage('Payment verified successfully! Redirecting to orders...');
                 setCartItems({});
                 refreshCustomCart(token);
-                toast.success('Payment Successful!');
+                if (response.data.manufacturingNotification === 'failed') {
+                    toast.warn('Payment successful, but the manufacturing email could not be sent. Please contact the store.');
+                } else {
+                    toast.success('Payment Successful!');
+                }
                 setTimeout(() => navigate('/order'), 1200);
             } else {
                 setStatusMessage('Payment was cancelled or unsuccessful. Redirecting to cart...');

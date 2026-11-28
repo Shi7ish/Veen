@@ -38,7 +38,9 @@ const GroupPayment = ({ item, onPaid }) => {
         handler: async (response) => {
           try {
             const check = await axios.post(backendURL + "/api/order/group-verify", response, { headers: { token } });
-            if (check.data.success) toast.success(check.data.message);
+            if (check.data.success && check.data.manufacturingNotification === "failed") {
+              toast.warn("Payment received, but the manufacturing email could not be sent. Please contact the store.");
+            } else if (check.data.success) toast.success(check.data.message);
             else toast.error(check.data.message || "Payment verification failed");
           } catch (error) {
             toast.error(error.message);

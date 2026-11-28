@@ -53,7 +53,11 @@ const PlaceOrder = () => {
             navigate('/order');
             setCartItems({});
             refreshCustomCart(token);
-            toast.success("Order placed successfully!");
+            if (data.manufacturingNotification === "failed") {
+              toast.warn("Order placed, but the manufacturing email could not be sent. Please contact the store.");
+            } else {
+              toast.success("Order placed successfully!");
+            }
           } else {
             toast.error(data.message || "Payment verification failed");
           }
@@ -121,7 +125,11 @@ const PlaceOrder = () => {
           if (response.data.success) {
             setCartItems({});
             refreshCustomCart(token);
-            toast.success("Order Placed Successfully!");
+            if (response.data.manufacturingNotification === "failed") {
+              toast.warn("Order placed, but the manufacturing email could not be sent. Please contact the store.");
+            } else {
+              toast.success(response.data.message || "Order Placed Successfully!");
+            }
             navigate('/order');
           } else {
             toast.error(response.data.message);

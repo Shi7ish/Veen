@@ -5,6 +5,7 @@ import razorpay from "../config/razorpay.js";
 import { buildOrder, clearOrderedCustomItems } from "../utils/buildOrder.js";
 import { statusBlock } from "../utils/orderGates.js";
 import { getSettings, requireNoReturn } from "../utils/settings.js";
+import { forwardManufacturingOrder } from "../utils/manufacturingEmail.js";
 
 // Global variables
 const currency = 'inr';
@@ -36,8 +37,9 @@ const placeOrder = async (req, res) => {
 
         await userModel.findByIdAndUpdate(userId, { cartData: {} });
         await clearOrderedCustomItems(userId, items);
+        const manufacturingNotification = await forwardManufacturingOrder(newOrder._id);
 
-        return res.json({ success: true, message: 'Order Placed Successfully' });
+        return res.json({ success: true, message: 'Order Placed Successfully', manufacturingNotification });
     } catch (error) {
         console.error("placeOrder error:", error);
         return res.json({ success: false, message: error.message });
@@ -145,9 +147,10 @@ const verifyStripe = async (req, res) => {
                 return res.json({ success: false, message: 'Payment has not been completed' });
             }
             await orderModel.findByIdAndUpdate(orderId, { payment: true });
+            const manufacturingNotification = await forwardManufacturingOrder(orderId);
             await userModel.findByIdAndUpdate(userId, { cartData: {} });
             await clearOrderedCustomItems(userId, order.items);
-            return res.json({ success: true });
+            return res.json({ success: true, manufacturingNotification });
         } else {
             await orderModel.deleteOne({ _id: orderId, userId, paymentMethod: 'Stripe', payment: false });
             return res.json({ success: false });
@@ -227,9 +230,10 @@ const verifyRazorpay = async (req, res) => {
                 return res.json({ success: false, message: "Payment does not match this order" });
             }
             const paidOrder = await orderModel.findByIdAndUpdate(own._id, { payment: true });
+            const manufacturingNotification = await forwardManufacturingOrder(own._id);
             await userModel.findByIdAndUpdate(userId, { cartData: {} });
             await clearOrderedCustomItems(userId, paidOrder?.items);
-            return res.json({ success: true, message: "Payment Successful" });
+            return res.json({ success: true, message: "Payment Successful", manufacturingNotification });
         } else {
             return res.json({ success: false, message: "Payment Failed" });
         }
@@ -283,6 +287,31 @@ const updateStatus = async (req, res) => {
     }
 };
 
+const retryManufacturingEmail = async (req, res) => {
+    try {
+        const { orderId } = req.body;
+        const order = await orderModel.findById(orderId);
+        if (!order) {
+            return res.json({ success: false, message: 'Order not found' });
+        }
+
+        const manufacturingNotification = await forwardManufacturingOrder(orderId);
+        if (manufacturingNotification === 'sent') {
+            return res.json({ success: true, message: 'Manufacturing email sent successfully' });
+        }
+        if (manufacturingNotification === 'sending') {
+            return res.json({ success: true, message: 'Manufacturing email is already being sent' });
+        }
+        if (manufacturingNotification === 'pending') {
+            return res.json({ success: false, message: 'This order is not ready for manufacturing yet' });
+        }
+        return res.json({ success: false, message: 'Manufacturing email could not be sent. Check the server email configuration and logs.' });
+    } catch (error) {
+        console.error("retryManufacturingEmail error:", error);
+        return res.json({ success: false, message: error.message });
+    }
+};
+
 export {
     placeOrder,
     placeRazorpayOrder,
@@ -291,5 +320,6 @@ export {
     userOrders,
     updateStatus,
     verifyStripe,
-    verifyRazorpay
+    verifyRazorpay,
+    retryManufacturingEmail
 };

@@ -1,6 +1,7 @@
 import orderModel from "../models/OrderModel.js";
 import { looksLikeImage, uploadBuffer } from "./customUploadController.js";
 import { summarizeDesignStatus } from "../utils/designStatus.js";
+import { forwardManufacturingOrder } from "../utils/manufacturingEmail.js";
 
 const PREVIEW_FOLDER = "veen/design-previews"
 
@@ -104,10 +105,14 @@ const respondToDesign = async (req, res) => {
                 }
         )
         await orderModel.findByIdAndUpdate(orderId, { items, designStatus })
+        const manufacturingNotification = action === "approve"
+            ? await forwardManufacturingOrder(orderId)
+            : "pending"
 
         return res.json({
             success: true,
-            message: action === "approve" ? "Design approved. We will start printing." : "Your changes have been sent to us."
+            message: action === "approve" ? "Design approved. We will start printing." : "Your changes have been sent to us.",
+            manufacturingNotification
         })
     } catch (error) {
         return respondError(res, "respondToDesign", error)

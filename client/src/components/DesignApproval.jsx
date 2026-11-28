@@ -44,7 +44,11 @@ const DesignApproval = ({ item, onChanged }) => {
         { headers: { token } }
       );
       if (response.data.success) {
-        toast.success(response.data.message);
+        if (response.data.manufacturingNotification === "failed") {
+          toast.warn("Design approved, but the manufacturing email could not be sent. Please contact the store.");
+        } else {
+          toast.success(response.data.message);
+        }
         setAsking(false);
         setComment("");
         if (onChanged) onChanged();
